@@ -9,8 +9,8 @@
 | Overview | https://claudecertifications.com/claude-certified-architect |  ✅ | Inofficial, Link collection |
 | 12 week plan | https://claudecertifications.com/claude-certified-architect/study-guide | ✅ | Inofficial, Bullet points only, detailed plan maybe hidded because we are not partner yet | 
 | Mock certification  | https://claude-certified-architect-mock-exam-cyberskill.vercel.app/ | ❌ | Is not deployed anymore |
-| Mock certification | https://practice.cyberskill.world/ | ❌ | Now only we registory |
-| Mock certification | https://claudecertificationguide.com/ | ❌ | Wrong |
+| Mock certification | https://practice.cyberskill.world/ | ✅ | Generated from the exam guide, some solution are wrong |
+| Mock certification | https://claudecertificationguide.com/ | ❌ | TODO |
 | Memory and claude instruction | https://code.claude.com/docs/en/memory | ❌ | TODO |
 | Better version of links.md | https://github.com/paullarionov/claude-certified-architect/blob/main/guide_en.MD | ❌ | TODO |
 | Mock exam | https://www.youtube.com/watch?v=PUnB9b6VIWk | ❌ | TODO |
