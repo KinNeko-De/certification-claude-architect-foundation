@@ -14,6 +14,7 @@
 | Memory and claude instruction | https://code.claude.com/docs/en/memory | ❌ | TODO |
 | Better version of links.md | https://github.com/paullarionov/claude-certified-architect/blob/main/guide_en.MD | ❌ | TODO |
 | Mock exam | https://www.youtube.com/watch?v=PUnB9b6VIWk | ❌ | TODO |
+| Mock certification | https://aicertexams.com/ | ✅ | Free 20-question practice test with detailed explanations (independent prep platform) |
 
 # Courses
 - https://anthropic.skilljar.com/
